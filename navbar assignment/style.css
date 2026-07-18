@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+nav{
+    width: 100%;
+    background-color: rgb(0, 139, 120);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    list-style: none;
+}
+
+
+ul a{
+    color:white;
+    text-decoration: none;
+}
+
+
+.button-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
